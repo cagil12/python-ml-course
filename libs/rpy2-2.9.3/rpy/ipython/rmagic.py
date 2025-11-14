@@ -96,12 +96,8 @@ from IPython.core.magic_arguments import (argument,
                                           magic_arguments,
                                           parse_argstring)
 
-# TODO: drop support for ipython < 5.0
-try:
-    from IPython.external.simplegeneric import generic
-except ImportError:
-    # IPython 4.0
-    from simplegeneric import generic
+# IPython >= 5.0 is now required
+from IPython.external.simplegeneric import generic
 
 
 class RInterpreterError(ri.RRuntimeError):
